@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { BattleState, Character, GameState, Position, Team } from './types';
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
+import './styles.css';
 
 type DraftCharacter = Omit<Character, 'position' | 'stats'> & {
   position?: Position | null;
